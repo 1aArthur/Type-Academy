@@ -1,0 +1,6 @@
+{
+  "name": "Typing Academy",
+  "description": "Plataforma profissional para ensinar, praticar e aprimorar velocidade e precisão de digitação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
